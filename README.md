@@ -1,4 +1,4 @@
-# edward-alchemist
+# caelestia-alchemist
 
 A tiny, fully hand-pixelled **Edward Elric** who lives on your desktop.
 Click him: he **claps**, a **transmutation circle** flashes, sparks fly —
@@ -33,8 +33,8 @@ Equivalent exchange: one click, one new desktop.
 ## Install
 
 ```bash
-git clone https://github.com/kichuu/edward-alchemist.git
-cd edward-alchemist
+git clone https://github.com/kichuu/caelestia-alchemist.git
+cd caelestia-alchemist
 ./install.sh
 ```
 
